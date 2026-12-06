@@ -26,6 +26,8 @@ An n8n workflow that checks website availability, logs status information, and s
 
 **Workflow File:** [website-monitoring-public-safe.json](./website-monitoring-public-safe.json)
 
+![Website Monitoring Workflow Overview](screenshots/website-monitoring-overview.png)
+
 **Note:** This is a sanitized workflow template. Configure your own credentials, Google Sheet, Telegram chat, and Data Table after importing it into n8n.
 
 ## About This Portfolio
@@ -34,4 +36,4 @@ This repository showcases my practical projects in n8n workflow automation and A
 
 ## Contact
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/) to discuss workflow automation and AI integration projects.
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/mehedi-hasan-paik-53a794321/) to discuss workflow automation and AI integration projects.
